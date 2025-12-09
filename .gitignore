@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+logs/
+failure_state.json
+pg_data/
+pg_logs/
+*.sqlite
+.DS_Store
+
